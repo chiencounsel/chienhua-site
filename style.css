@@ -202,6 +202,16 @@ h3 { font-size: 1.1rem; margin: 0 0 6px; }
 .timeline p { margin: 0; color: var(--muted); }
 
 .contact { padding-bottom: 72px; }
+.note {
+  margin: 28px 0 0;
+  padding: 14px 18px;
+  border-left: 3px solid var(--accent);
+  background: var(--accent-soft);
+  border-radius: 8px;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+.note a { color: var(--accent); font-weight: 500; }
 
 .site-footer {
   border-top: 1px solid var(--line);

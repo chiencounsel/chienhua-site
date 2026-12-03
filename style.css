@@ -146,6 +146,14 @@ h3 { font-size: 1.1rem; margin: 0 0 6px; }
   font-family: "Noto Serif TC", serif;
   font-size: 3rem;
 }
+.avatar { position: relative; }
+.avatar img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
 .about-grid p { margin-top: 0; }
 
 .cards {

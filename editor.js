@@ -108,6 +108,12 @@
     saveBtn.hidden = false;
     if (!dirty) setStatus('點文字即可修改');
 
+    // 摺疊的問答在編輯時全部展開，存檔時會恢復成摺疊
+    document.querySelectorAll('details:not([open])').forEach((d) => {
+      d.setAttribute('data-ed-closed', '');
+      d.open = true;
+    });
+
     document.querySelectorAll(EDITABLE).forEach(makeEditable);
     document.querySelectorAll('[data-repeat]').forEach((list) => {
       [...list.children].forEach(addTools);
@@ -133,6 +139,10 @@
       n.removeAttribute('spellcheck');
     });
     document.querySelectorAll('.ed-item').forEach((n) => n.classList.remove('ed-item'));
+    document.querySelectorAll('details').forEach((d) => {
+      d.open = false;
+      d.removeAttribute('data-ed-closed');
+    });
     saveBtn.hidden = !dirty;
     setStatus(dirty ? '有尚未儲存的修改' : '');
   }
@@ -177,7 +187,8 @@
     markDirty();
   }
 
-  function placeholderFor(el) {
+  function placeholderFor(el, list) {
+    if (list.closest('.faq')) return el.matches('h3') ? '新的問題' : '在這裡輸入回答';
     if (el.matches('.btn')) return '新按鈕';
     if (el.matches('h3')) return '新項目標題';
     if (el.matches('.when')) return '年份';
@@ -193,7 +204,7 @@
     const fields = clone.matches('[contenteditable="true"]')
       ? [clone]
       : [...clone.querySelectorAll('[contenteditable="true"]')];
-    fields.forEach((f) => (f.textContent = placeholderFor(f)));
+    fields.forEach((f) => (f.textContent = placeholderFor(f, list)));
     if (clone.matches('a')) clone.setAttribute('href', '#');
     const ws = last.previousSibling && last.previousSibling.nodeType === 3
       ? last.previousSibling.textContent
@@ -295,9 +306,16 @@
       save();
       return;
     }
-    if (!editing || e.key !== 'Enter') return;
+    if (!editing) return;
     const el = e.target.closest('[contenteditable="true"]');
     if (!el) return;
+    // 問題標題在 <summary> 裡，避免空白鍵把問答收起來
+    if (e.key === ' ' && el.closest('summary')) {
+      e.preventDefault();
+      document.execCommand('insertText', false, ' ');
+      return;
+    }
+    if (e.key !== 'Enter') return;
     e.preventDefault();
     if (el.matches(MULTILINE) || e.shiftKey) document.execCommand('insertLineBreak');
   });
@@ -313,7 +331,7 @@
     'click',
     (e) => {
       if (!editing || e.target.closest('[data-editor-ui]')) return;
-      if (e.target.closest('a')) e.preventDefault();
+      if (e.target.closest('a, summary')) e.preventDefault();
     },
     true
   );
@@ -335,6 +353,10 @@
     });
     root.querySelectorAll('.ed-item').forEach((n) => n.classList.remove('ed-item'));
     root.querySelector('body').classList.remove('ed-on');
+    root.querySelectorAll('details').forEach((d) => {
+      d.removeAttribute('open');
+      d.removeAttribute('data-ed-closed');
+    });
     root.querySelectorAll('[class=""]').forEach((n) => n.removeAttribute('class'));
     if (photoSrc) {
       const img = root.querySelector('.avatar img');

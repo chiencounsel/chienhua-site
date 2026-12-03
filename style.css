@@ -209,6 +209,34 @@ h3 { font-size: 1.1rem; margin: 0 0 6px; }
 .when { color: var(--muted); font-size: 0.95rem; }
 .timeline p { margin: 0; color: var(--muted); }
 
+/* 常見問題 */
+.faq { display: grid; gap: 12px; }
+.faq details {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 18px 22px;
+}
+.faq summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  cursor: pointer;
+  list-style: none;
+}
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after {
+  content: "+";
+  flex: none;
+  color: var(--accent);
+  font-size: 1.4rem;
+  line-height: 1;
+}
+.faq details[open] summary::after { content: "−"; }
+.faq summary h3 { margin: 0; }
+.faq details p { margin: 12px 0 0; color: var(--muted); }
+
 .contact { padding-bottom: 72px; }
 .note {
   margin: 28px 0 0;

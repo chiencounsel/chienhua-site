@@ -1,166 +1,208 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="zh-Hant-TW">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>陳芊華｜諮商心理師</title>
-  <meta name="description" content="陳芊華，臺北市諮商心理師，專長戲劇治療、伴侶治療與青少年心理治療。為有困擾的人，陪伴走過低潮。">
+  <title>陳芊華｜諮商心理師：在故事裡看見自己</title>
+  <meta name="description" content="台灣諮商心理師陳芊華的心理教育網站。從電影、戲劇與生活裡的故事出發，陪你慢慢理解情緒、關係與自己。">
+  <meta property="og:title" content="陳芊華｜諮商心理師：在故事裡看見自己">
+  <meta property="og:description" content="台灣諮商心理師陳芊華的心理教育網站。從電影、戲劇與生活裡的故事出發，陪你慢慢理解情緒、關係與自己。">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_TW">
+  <!-- 【請自行填寫】分享縮圖：放一張 1200×630 的圖片到 assets/images/，再把下一行取消註解並改成完整網址 -->
+  <!-- <meta property="og:image" content="https://你的帳號.github.io/你的repo/assets/images/og-image.jpg"> -->
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&amp;display=swap">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
+  <a class="skip-link" href="#main">跳到主要內容</a>
   <header class="site-header">
-    <nav class="nav container">
-      <a class="brand" href="#top">陳芊華</a>
-      <ul class="nav-links">
-        <li><a href="#about">關於我</a></li>
-        <li><a href="#expertise">專長</a></li>
-        <li><a href="#experience">經歷</a></li>
-        <li data-section="work" hidden><a href="#work">作品</a></li>
-        <li data-section="faq"><a href="#faq">常見問題</a></li>
+    <nav class="nav container" aria-label="主要導覽">
+      <a class="brand" href="index.html">陳芊華｜諮商心理師</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>選單
+      </button>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="index.html" aria-current="page">首頁</a></li>
+        <li><a href="about.html">關於心理師</a></li>
+        <li><a href="articles.html">心理文章</a></li>
         <li><a href="#contact">聯絡</a></li>
       </ul>
     </nav>
   </header>
-
-  <main id="top">
-    <!-- 首屏 -->
-    <section class="hero container">
-      <p class="eyebrow">諮商心理師 · 臺北市</p>
-      <h1>為有困擾的人，<br>陪伴走過低潮。</h1>
-      <p class="lead">專長戲劇治療、伴侶治療與青少年心理治療。</p>
-      <div class="hero-actions">
-        <a class="btn btn-primary" href="#contact">與我聯絡</a>
-        <a class="btn btn-ghost" href="#expertise">了解專長</a>
-      </div>
-    </section>
-
-    <!-- 關於我 -->
-    <section id="about" class="section container">
-      <h2>關於我</h2>
-      <div class="about-grid">
-        <div class="avatar" aria-hidden="true">芊</div>
-        <div>
-          <div data-repeat="段落">
-            <p>我是陳芊華，一位關懷青少年的諮商心理師。</p>
+  <main id="main">
+    <!-- 1 主視覺 -->
+    <section class="hero" aria-labelledby="hero-title">
+      <!-- 柔焦葉影裝飾（換成自己的背景照片後，可刪除這段 svg） -->
+      <svg class="hero-leaves" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+        <g fill="#8A9A82">
+          <path d="M880 60c90 10 150 70 160 160-90-10-150-70-160-160z" opacity=".55"/>
+          <path d="M1010 260c70-40 150-30 200 30-70 40-150 30-200-30z" opacity=".45"/>
+          <path d="M760 420c40-80 110-120 190-110-40 80-110 120-190 110z" opacity=".4"/>
+          <path d="M60 470c60-60 140-70 210-30-60 60-140 70-210 30z" opacity=".35"/>
+        </g>
+        <g fill="#F2C9A0">
+          <path d="M960 380c20-90 80-150 170-160-20 90-80 150-170 160z" opacity=".9"/>
+          <path d="M700 120c80-30 160 0 200 70-80 30-160 0-200-70z" opacity=".8"/>
+          <path d="M180 60c80 0 140 50 160 130-80 0-140-50-160-130z" opacity=".6"/>
+        </g>
+        <g fill="#A65E34">
+          <path d="M1080 130c50 20 80 60 80 110-50-20-80-60-80-110z" opacity=".25"/>
+          <path d="M840 520c30-50 80-70 130-60-30 50-80 70-130 60z" opacity=".2"/>
+        </g>
+      </svg>
+      <div class="container">
+        <div class="hero-inner fade-in">
+          <p class="eyebrow">台灣諮商心理師　陳芊華</p>
+          <h1 id="hero-title">陪你在故事裡，看見自己</h1>
+          <p class="hero-lead">電影、戲劇與生活裡的每一段故事，都可能是我們理解情緒、關係與自己的入口。這裡是一個慢慢讀、慢慢想的地方。</p>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="articles.html">閱讀心理文章</a>
+            <a class="btn btn-secondary" href="about.html">了解心理師</a>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 專長 -->
-    <section id="expertise" class="section container">
-      <h2>專長領域</h2>
-      <div class="cards" data-repeat="專長">
-        <article class="card">
-          <h3>戲劇治療</h3>
-          <p>透過角色扮演、故事與肢體表達，探索難以用言語說出的感受。</p>
-        </article>
-        <article class="card">
-          <h3>伴侶治療</h3>
-          <p>協助伴侶看見彼此的互動模式，重新建立溝通與連結。</p>
-        </article>
-        <article class="card">
-          <h3>青少年心理治療</h3>
-          <p>陪伴青少年面對情緒、人際、學業與家庭中的壓力。</p>
-        </article>
+    <!-- 2 心理師介紹 -->
+    <section class="section section-apricot" aria-labelledby="intro-title">
+      <div class="container">
+        <div class="intro-grid">
+          <figure class="photo-frame">
+            <!-- 【請自行填寫】照片：把照片放到 assets/images/，再把 src 改成例如 assets/images/portrait.jpg -->
+            <img src="assets/images/portrait-placeholder.svg" alt="諮商心理師陳芊華的照片" width="400" height="500">
+          </figure>
+          <div class="intro-text fade-in">
+            <p class="eyebrow">關於心理師</p>
+            <h2 id="intro-title">嗨，我是陳芊華</h2>
+            <p>我是台灣諮商心理師。</p>
+            <p>我曾經很想走上表演這條路，後來因為現實的考量，轉向了心理學。但後來我發現，戲劇並沒有離開我，它換了一種方式，成為我陪伴人的語言。</p>
+            <p>以前我以為，諮商就是給建議。現在我更相信，諮商是陪著一個人，慢慢看見自己的樣子。</p>
+            <p>我喜歡用電影與戲劇當作入口，因為我們常常在別人的故事裡，認出自己的一小部分。在這個網站，我想用生活的語言，分享情緒理解、自我覺察與心理教育。</p>
+            <div class="btn-row">
+              <a class="btn btn-secondary" href="about.html">了解更多</a>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
-    <!-- 經歷 -->
-    <section id="experience" class="section container">
-      <h2>經歷</h2>
-      <ol class="timeline" data-repeat="經歷">
-        <li>
-          <span class="when">2026.02 — 至今</span>
-          <div>
-            <h3>合作心理師 · 晴風治療所</h3>
-          </div>
-        </li>
-        <li>
-          <span class="when">2025.11 — 至今</span>
-          <div>
-            <h3>關懷青少年心理健康急救課程專員 · 華人心理治療研究發展基金會</h3>
-          </div>
-        </li>
-        <li>
-          <span class="when">學歷</span>
-          <div>
-            <h3>實踐大學 · 家庭諮商輔導研究所</h3>
-          </div>
-        </li>
-        <li>
-          <span class="when">學歷</span>
-          <div>
-            <h3>輔仁大學 · 心理學系</h3>
-          </div>
-        </li>
-      </ol>
-    </section>
-
-    <!-- 作品（目前隱藏，可在編輯模式按「顯示此區」） -->
-    <section id="work" class="section container" hidden>
-      <h2>精選作品</h2>
-      <div class="cards" data-repeat="作品">
-        <a class="card card-link" href="#">
-          <span class="tag">專案</span>
-          <h3>作品名稱一</h3>
-          <p>一句話說明背景、你的角色，以及成果（最好有數字）。</p>
-        </a>
-        <a class="card card-link" href="#">
-          <span class="tag">演講</span>
-          <h3>作品名稱二</h3>
-          <p>一句話說明背景、你的角色，以及成果（最好有數字）。</p>
-        </a>
-        <a class="card card-link" href="#">
-          <span class="tag">文章</span>
-          <h3>作品名稱三</h3>
-          <p>一句話說明背景、你的角色，以及成果（最好有數字）。</p>
-        </a>
+    <!-- 3 心理文章精選（內容由 assets/js/main.js 的 FEATURED 決定） -->
+    <section class="section" aria-labelledby="latest-title">
+      <div class="container">
+        <div class="section-head fade-in">
+          <p class="eyebrow">最新文章</p>
+          <h2 id="latest-title">在生活裡理解自己</h2>
+          <p>這裡收錄心理教育、生活觀察與電影裡的心理，希望能陪你慢慢整理心裡的感受。</p>
+        </div>
+        <ul class="card-grid" id="featured-list"></ul>
+        <noscript><p>文章卡片需要啟用 JavaScript 才能顯示，你也可以直接前往<a href="articles.html">所有文章</a>。</p></noscript>
+        <div class="btn-row center">
+          <a class="btn btn-secondary" href="articles.html">所有文章</a>
+        </div>
       </div>
     </section>
 
-    <!-- 常見問題 -->
-    <section id="faq" class="section container">
-      <h2>常見問題</h2>
-      <div class="faq" data-repeat="問題">
-        <details>
-          <summary><h3>第一次諮商會做什麼？</h3></summary>
-          <p>（請填寫：第一次會談的流程，例如了解來談困擾、說明諮商方式與保密原則、一起討論目標。）</p>
-        </details>
-        <details>
-          <summary><h3>諮商的費用與時間？</h3></summary>
-          <p>（請填寫：每次會談長度、費用、預約與取消方式。）</p>
-        </details>
-        <details>
-          <summary><h3>談話內容會保密嗎？</h3></summary>
-          <p>（請填寫：保密原則，以及依法需要通報等保密的例外情況。）</p>
-        </details>
-        <details>
-          <summary><h3>青少年可以自己來諮商嗎？</h3></summary>
-          <p>（請填寫：未成年人預約的方式，以及是否需要家長或監護人同意。）</p>
-        </details>
+    <!-- 4 我關注的方向 -->
+    <section class="section section-apricot" aria-labelledby="focus-title">
+      <div class="container">
+        <div class="section-head fade-in">
+          <p class="eyebrow">從這裡開始</p>
+          <h2 id="focus-title">我關注的方向</h2>
+          <p>每個人想探索的事不一樣。下面是我比較常陪伴與書寫的主題，你可以從有感覺的那一個開始看。</p>
+        </div>
+        <ul class="focus-grid">
+          <li class="focus-card fade-in">
+            <h3><span class="focus-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17a4 4 0 0 1-.4-8A5.5 5.5 0 0 1 17.3 8 3.8 3.8 0 0 1 17 17H7z"/></svg></span>情緒的重量</h3>
+            <p>煩躁、低落、焦慮、麻木……這些感覺想告訴我們什麼？</p>
+          </li>
+          <li class="focus-card fade-in">
+            <h3><span class="focus-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8"/><path d="M12 8a4 4 0 0 1 0 8"/></svg></span>認識自己</h3>
+            <p>為什麼我總是這樣反應？想更了解自己的模式與需要。</p>
+          </li>
+          <li class="focus-card fade-in">
+            <h3><span class="focus-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="9" cy="12" r="5"/><circle cx="15" cy="12" r="5"/></svg></span>關係裡的我們</h3>
+            <p>與家人、朋友、伴侶或同事相處時，那些說不出口的卡住。</p>
+          </li>
+          <li class="focus-card fade-in">
+            <h3><span class="focus-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 18c4 0 6-2 8-6s4-6 8-6"/><circle cx="20" cy="6" r="1.5"/></svg></span>生活的轉彎</h3>
+            <p>升學、工作、搬家、分手或角色改變，需要一點空間重新站穩。</p>
+          </li>
+        </ul>
+        <div class="btn-row center">
+          <a class="btn btn-primary" href="articles.html">閱讀相關文章</a>
+          <a class="btn btn-secondary" href="#contact">與我聯絡</a>
+        </div>
       </div>
     </section>
 
-    <!-- 聯絡 -->
-    <section id="contact" class="section container contact">
-      <h2>與我聯絡</h2>
-      <p class="lead">如需預約諮商或合作邀約，歡迎來信。</p>
-      <div class="hero-actions" data-repeat="按鈕">
-        <a class="btn btn-primary" href="mailto:chiencounsel@gmail.com">chiencounsel@gmail.com</a>
+    <!-- 5 常見問題（原生 details/summary，可用鍵盤 Enter／空白鍵展開） -->
+    <section class="section" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="section-head center fade-in">
+          <h2 id="faq-title">第一次接觸諮商，你可能會想知道</h2>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>諮商是什麼？</summary>
+            <p>諮商是一段被專業陪伴的談話。你可以在安全的空間裡，說說自己的經驗與感受，一起慢慢整理，看見自己的需要與可能的方向。</p>
+          </details>
+          <details>
+            <summary>一定要很嚴重才能諮商嗎？</summary>
+            <p>不需要。不一定要「很嚴重」才值得被聽見。如果你只是想更了解自己、整理一段關係或一個決定，也都是可以開始談的理由。</p>
+          </details>
+          <details>
+            <summary>第一次諮商要做什麼？</summary>
+            <p>第一次通常會先彼此認識，聊聊你目前最在意的事，也說明諮商如何進行。你不需要一次說完全部，可以照自己的節奏。</p>
+          </details>
+          <details>
+            <summary>諮商前我需要準備什麼？</summary>
+            <p>不需要特別準備。如果願意，可以想想自己最近最想談的一件事，或是你希望諮商能帶來什麼不同。想不出來也沒關係。</p>
+          </details>
+        </div>
       </div>
-      <p class="note">如果你正處於危機或有立即的安全疑慮，請撥打 <a href="tel:1925">1925 安心專線</a>（24 小時免付費），或撥打 110／119。</p>
+    </section>
+
+    <!-- 心理教育提醒 -->
+    <section class="section-tight" aria-labelledby="reminder-title">
+      <div class="container">
+        <div class="reminder fade-in">
+          <h2 id="reminder-title">溫柔提醒</h2>
+          <p>本網站內容為一般心理教育，不能取代個別化的心理諮商、醫療診斷或緊急協助。若正處於危機狀態，請立即聯絡當地緊急支援或可信任的專業人員。</p>
+          <p class="reminder-extra">如果你現在覺得很辛苦，你不需要獨自撐著，也不需要等到「夠嚴重」才開口。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 聯絡區 -->
+    <section id="contact" class="section section-apricot contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="inner fade-in">
+          <h2 id="contact-title">如果你想進一步了解，歡迎與我聯絡</h2>
+          <p>不用有完整的問題，也不用急著決定。無論是想詢問諮商相關的疑問，或是講座、工作坊、邀稿等合作，都可以寫信給我。我會在收信後盡快回覆。</p>
+          <div class="btn-row center">
+            <!-- 【請自行填寫】信箱：把 hello@example.com 換成你的信箱 -->
+            <a class="btn btn-primary" href="mailto:hello@example.com">寄信給我</a>
+          </div>
+          <p class="note">回覆時間可能需要一至三個工作天。</p>
+        </div>
+      </div>
     </section>
   </main>
 
-  <footer class="site-footer container">
-    <p>© <span id="year">2026</span> 陳芊華</p>
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-name">陳芊華｜諮商心理師</p>
+      <p>本網站內容為一般心理教育，不能取代個別化的心理諮商、醫療診斷或緊急協助。</p>
+      <!-- 【請自行填寫】執業登記資訊，例如：諮商心理師證書字號、執業機構。填好後把下一行取消註解 -->
+      <!-- <p>執業登記：（請填寫）</p> -->
+      <p class="copyright">© 2026 陳芊華 版權所有</p>
+    </div>
   </footer>
-
-  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
-  <script src="editor.js"></script>
+  <script src="assets/js/main.js"></script>
 </body>
 </html>

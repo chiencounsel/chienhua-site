@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>心理文章｜陳芊華 諮商心理師</title>
+  <meta name="description" content="心理教育、生活觀察、自我覺察與情緒理解的書寫空間。從電影、戲劇與日常的小片段出發，陪你慢慢理解自己。">
+  <meta property="og:title" content="心理文章｜陳芊華 諮商心理師">
+  <meta property="og:description" content="心理教育、生活觀察、自我覺察與情緒理解的書寫空間。從電影、戲劇與日常的小片段出發，陪你慢慢理解自己。">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_TW">
+  <!-- 【請自行填寫】分享縮圖：放一張 1200×630 的圖片到 assets/images/，再把下一行取消註解並改成完整網址 -->
+  <!-- <meta property="og:image" content="https://你的帳號.github.io/你的repo/assets/images/og-image.jpg"> -->
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&amp;display=swap">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要內容</a>
+  <header class="site-header">
+    <nav class="nav container" aria-label="主要導覽">
+      <a class="brand" href="index.html">陳芊華｜諮商心理師</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>選單
+      </button>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="index.html">首頁</a></li>
+        <li><a href="about.html">關於心理師</a></li>
+        <li><a href="articles.html" aria-current="page">心理文章</a></li>
+        <li><a href="#contact">聯絡</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="container">
+        <p class="eyebrow">心理文章</p>
+        <h1 id="page-title">在生活裡理解自己</h1>
+        <p>這裡是心理教育、生活觀察、自我覺察與情緒理解的書寫空間。有些文章從電影與戲劇出發，有些來自日常生活的小片段。希望你在閱讀時，能慢慢找到屬於自己的理解，不急，也不用一次讀完。</p>
+      </div>
+    </section>
+
+    <section class="section" aria-label="文章列表">
+      <div class="container">
+        <div class="toolbar">
+          <div class="search-field" role="search">
+            <label for="article-search" class="visually-hidden">搜尋文章</label>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <input type="search" id="article-search" placeholder="搜尋文章" autocomplete="off">
+          </div>
+          <ul class="filters" id="category-filters" aria-label="文章分類"></ul>
+        </div>
+
+        <p class="result-status" id="list-top" tabindex="-1"><span id="result-status" role="status" aria-live="polite"></span></p>
+        <ul class="card-grid" id="article-list"></ul>
+        <p class="empty-state" id="empty-state" role="status" hidden>找不到相關文章，換個關鍵字試試看。</p>
+        <noscript>
+          <p>文章列表需要啟用 JavaScript。你也可以直接閱讀：</p>
+          <ul>
+            <li><a href="articles/name-your-emotion.html">articles/name-your-emotion.html</a></li>
+            <li><a href="articles/end-of-day-ritual.html">articles/end-of-day-ritual.html</a></li>
+            <li><a href="articles/always-saying-its-okay.html">articles/always-saying-its-okay.html</a></li>
+            <li><a href="articles/crying-at-movies.html">articles/crying-at-movies.html</a></li>
+            <li><a href="articles/distance-in-intimacy.html">articles/distance-in-intimacy.html</a></li>
+            <li><a href="articles/listening-not-fixing.html">articles/listening-not-fixing.html</a></li>
+            <li><a href="articles/what-is-counseling.html">articles/what-is-counseling.html</a></li>
+            <li><a href="articles/not-serious-enough.html">articles/not-serious-enough.html</a></li>
+            <li><a href="articles/role-reversal.html">articles/role-reversal.html</a></li>
+            <li><a href="articles/riverside-walk.html">articles/riverside-walk.html</a></li>
+          </ul>
+        </noscript>
+
+        <nav class="pagination" id="pagination" aria-label="文章分頁" hidden>
+          <button type="button" class="btn btn-secondary" id="page-prev">上一頁</button>
+          <span class="page-info" id="page-info"></span>
+          <button type="button" class="btn btn-secondary" id="page-next">下一頁</button>
+        </nav>
+      </div>
+    </section>
+
+    <!-- 心理教育提醒 -->
+    <section class="section-tight" aria-labelledby="reminder-title">
+      <div class="container">
+        <div class="reminder fade-in">
+          <h2 id="reminder-title">溫柔提醒</h2>
+          <p>本網站內容為一般心理教育，不能取代個別化的心理諮商、醫療診斷或緊急協助。若正處於危機狀態，請立即聯絡當地緊急支援或可信任的專業人員。</p>
+          <p class="reminder-extra">如果你現在覺得很辛苦，你不需要獨自撐著，也不需要等到「夠嚴重」才開口。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 聯絡區 -->
+    <section id="contact" class="section section-apricot contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="inner fade-in">
+          <h2 id="contact-title">如果你想進一步了解，歡迎與我聯絡</h2>
+          <p>不用有完整的問題，也不用急著決定。無論是想詢問諮商相關的疑問，或是講座、工作坊、邀稿等合作，都可以寫信給我。我會在收信後盡快回覆。</p>
+          <div class="btn-row center">
+            <!-- 【請自行填寫】信箱：把 hello@example.com 換成你的信箱 -->
+            <a class="btn btn-primary" href="mailto:hello@example.com">寄信給我</a>
+          </div>
+          <p class="note">回覆時間可能需要一至三個工作天。</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-name">陳芊華｜諮商心理師</p>
+      <p>本網站內容為一般心理教育，不能取代個別化的心理諮商、醫療診斷或緊急協助。</p>
+      <!-- 【請自行填寫】執業登記資訊，例如：諮商心理師證書字號、執業機構。填好後把下一行取消註解 -->
+      <!-- <p>執業登記：（請填寫）</p> -->
+      <p class="copyright">© 2026 陳芊華 版權所有</p>
+    </div>
+  </footer>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

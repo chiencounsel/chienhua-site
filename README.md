@@ -26,7 +26,7 @@
 
 在檔案裡搜尋「**【請自行填寫】**」就能找到每一個位置。
 
-1. **信箱**（已完成）：目前是 `chiencounsel@gmail.com`，在所有 `.html` 檔聯絡區的「寄信給我」按鈕。
+1. **信箱**（已完成）：目前是 `chiencounsel@gmail.com`，在所有 `.html` 檔聯絡區的「聯繫合作」按鈕。
    要更換時，用 VS Code 的「在檔案中取代」（`Ctrl + Shift + H`）一次把舊信箱換成新的。
 2. **照片**（已完成）：目前是 `assets/images/portrait.jpg`，若要換照片見下方「換照片」。
 3. **主視覺背景圖（選擇性）**：`assets/css/style.css` 最上方的 `--hero-photo`。

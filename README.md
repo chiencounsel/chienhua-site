@@ -26,9 +26,9 @@
 
 在檔案裡搜尋「**【請自行填寫】**」就能找到每一個位置。
 
-1. **信箱**：全站的 `hello@example.com`（所有 `.html` 檔都有，在聯絡區的「寄信給我」按鈕）。
-   用 VS Code 的「在檔案中取代」（`Ctrl + Shift + H`）一次把 `hello@example.com` 換成你的信箱。
-2. **照片**：`index.html`、`about.html` 裡的 `assets/images/portrait-placeholder.svg`（見下方「換照片」）。
+1. **信箱**（已完成）：目前是 `chiencounsel@gmail.com`，在所有 `.html` 檔聯絡區的「寄信給我」按鈕。
+   要更換時，用 VS Code 的「在檔案中取代」（`Ctrl + Shift + H`）一次把舊信箱換成新的。
+2. **照片**（已完成）：目前是 `assets/images/portrait.jpg`，若要換照片見下方「換照片」。
 3. **主視覺背景圖（選擇性）**：`assets/css/style.css` 最上方的 `--hero-photo`。
 4. **執業登記資訊**：每個 `.html` 檔頁尾的註解 `<!-- <p>執業登記：（請填寫）</p> -->`。
 5. **關於頁的「專業訓練」與「工作取向」**：`about.html` 裡兩個虛線框的區塊。
@@ -76,9 +76,9 @@
 ## 五、如何換照片
 
 ### 個人照片
-1. 準備一張直式照片（比例約 4:5，例如 800×1000 像素），檔名用英文，例如 `portrait.jpg`。
+1. 準備一張直式照片（照片會裁成 4:5 顯示，臉放在畫面中間附近比較好），寬度約 1000 像素、檔案大小 300KB 以內，檔名用英文，例如 `portrait-2.jpg`。
 2. 放進 `assets/images/` 資料夾。
-3. 打開 `index.html` 和 `about.html`，把 `assets/images/portrait-placeholder.svg` 改成 `assets/images/portrait.jpg`。
+3. 打開 `index.html` 和 `about.html`，把 `assets/images/portrait.jpg` 改成新照片的檔名。
 4. `alt="諮商心理師陳芊華的照片"` 是給看不到圖片的人（例如使用螢幕報讀的人）的文字描述，可以依照片內容調整。
 
 ### 首頁主視覺背景

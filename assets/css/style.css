@@ -24,7 +24,7 @@
   /* 【可替換】主視覺背景圖：
      換成自己的照片時，把 none 改成 url("../images/hero.jpg")
      （路徑是相對於這個 css 檔，照片請放在 assets/images/ 資料夾） */
-  --hero-photo: none;
+  --hero-photo: url("../images/hero.svg");
 
   /* 字體 */
   --font: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;

@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <!-- 原創主視覺插畫：暖杏色柔光與葉影（本網站自繪，可自由使用與修改） -->
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFF8F0"/>
+      <stop offset="0.45" stop-color="#FDEBD8"/>
+      <stop offset="1" stop-color="#F6D3B0"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFF6EA" stop-opacity="0.95"/>
+      <stop offset="0.5" stop-color="#FCE2C6" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#F2C9A0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#F2C9A0" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#F2C9A0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sageGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#8A9A82" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#8A9A82" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blurFar" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="14"/></filter>
+    <filter id="blurMid" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="blurNear" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="2.2"/></filter>
+    <!-- 一片葉子：長 100，沿 x 軸 -->
+    <path id="leaf" d="M0 0 C 22 -22, 70 -24, 100 0 C 70 24, 22 22, 0 0 Z"/>
+  </defs>
+
+  <!-- 底色與光 -->
+  <rect width="1600" height="900" fill="url(#sky)"/>
+  <circle cx="1180" cy="210" r="420" fill="url(#sun)"/>
+  <ellipse cx="1450" cy="780" rx="420" ry="260" fill="url(#glow)"/>
+  <ellipse cx="160" cy="820" rx="460" ry="240" fill="url(#sageGlow)"/>
+  <ellipse cx="820" cy="900" rx="520" ry="180" fill="url(#glow)" opacity="0.6"/>
+
+  <!-- 遠景：很模糊的葉影（像窗外樹影落在牆上） -->
+  <g filter="url(#blurFar)" fill="#8A9A82" opacity="0.32">
+    <path d="M1700 -40 Q 1420 140 1230 420" stroke="#8A9A82" stroke-width="9" fill="none"/>
+    <use xlink:href="#leaf" transform="translate(1600 30) rotate(150) scale(1.5)"/>
+    <use xlink:href="#leaf" transform="translate(1560 60) rotate(60) scale(1.3)"/>
+    <use xlink:href="#leaf" transform="translate(1480 110) rotate(170) scale(1.6)"/>
+    <use xlink:href="#leaf" transform="translate(1440 140) rotate(80) scale(1.4)"/>
+    <use xlink:href="#leaf" transform="translate(1370 210) rotate(160) scale(1.5)"/>
+    <use xlink:href="#leaf" transform="translate(1340 250) rotate(95) scale(1.3)"/>
+    <use xlink:href="#leaf" transform="translate(1280 320) rotate(175) scale(1.35)"/>
+    <use xlink:href="#leaf" transform="translate(1260 360) rotate(105) scale(1.2)"/>
+    <use xlink:href="#leaf" transform="translate(1235 415) rotate(120) scale(1.1)"/>
+  </g>
+  <g filter="url(#blurFar)" fill="#A9B5A1" opacity="0.28">
+    <path d="M-60 560 Q 160 610 360 760" stroke="#A9B5A1" stroke-width="8" fill="none"/>
+    <use xlink:href="#leaf" transform="translate(30 575) rotate(-60) scale(1.3)"/>
+    <use xlink:href="#leaf" transform="translate(90 590) rotate(30) scale(1.4)"/>
+    <use xlink:href="#leaf" transform="translate(170 620) rotate(-45) scale(1.2)"/>
+    <use xlink:href="#leaf" transform="translate(230 660) rotate(45) scale(1.3)"/>
+    <use xlink:href="#leaf" transform="translate(300 710) rotate(-20) scale(1.1)"/>
+  </g>
+
+  <!-- 中景：較清楚的鼠尾草葉枝，從右上垂下 -->
+  <g filter="url(#blurMid)" opacity="0.55">
+    <path d="M1620 120 Q 1460 260 1400 520" stroke="#7D8E75" stroke-width="5" fill="none"/>
+    <g fill="#8A9A82">
+      <use xlink:href="#leaf" transform="translate(1570 160) rotate(200) scale(0.95)"/>
+      <use xlink:href="#leaf" transform="translate(1545 185) rotate(110) scale(0.9)"/>
+      <use xlink:href="#leaf" transform="translate(1500 235) rotate(205) scale(1)"/>
+      <use xlink:href="#leaf" transform="translate(1480 265) rotate(115) scale(0.95)"/>
+      <use xlink:href="#leaf" transform="translate(1445 330) rotate(200) scale(0.95)"/>
+      <use xlink:href="#leaf" transform="translate(1432 365) rotate(105) scale(0.9)"/>
+      <use xlink:href="#leaf" transform="translate(1412 430) rotate(195) scale(0.85)"/>
+      <use xlink:href="#leaf" transform="translate(1405 465) rotate(110) scale(0.8)"/>
+      <use xlink:href="#leaf" transform="translate(1400 518) rotate(140) scale(0.7)"/>
+    </g>
+  </g>
+
+  <!-- 近景：幾片暖杏色葉子，輕微柔焦 -->
+  <g filter="url(#blurNear)">
+    <use xlink:href="#leaf" fill="#E9B88C" opacity="0.75" transform="translate(1250 700) rotate(-35) scale(1.25)"/>
+    <use xlink:href="#leaf" fill="#F2C9A0" opacity="0.85" transform="translate(1310 740) rotate(-75) scale(1.05)"/>
+    <use xlink:href="#leaf" fill="#D9A27A" opacity="0.5" transform="translate(1360 760) rotate(-10) scale(0.95)"/>
+    <use xlink:href="#leaf" fill="#A65E34" opacity="0.18" transform="translate(1180 760) rotate(-150) scale(0.8)"/>
+  </g>
+
+  <!-- 光斑 -->
+  <g fill="#FFFFFF" filter="url(#blurMid)">
+    <circle cx="1080" cy="140" r="26" opacity="0.55"/>
+    <circle cx="1010" cy="300" r="14" opacity="0.5"/>
+    <circle cx="1240" cy="560" r="20" opacity="0.4"/>
+    <circle cx="930" cy="620" r="12" opacity="0.4"/>
+    <circle cx="1530" cy="620" r="18" opacity="0.45"/>
+    <circle cx="700" cy="120" r="10" opacity="0.4"/>
+  </g>
+</svg>

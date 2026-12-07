@@ -618,6 +618,20 @@ a:hover { color: var(--apricot-deep-hover); }
 }
 .fill-in ul { margin: 0; padding-left: 1.3em; color: var(--text-soft); }
 
+/* 已填好的資訊區塊（例如關於頁的「專業訓練」） */
+.info-block {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 28px;
+  background: var(--card);
+  box-shadow: var(--shadow);
+}
+.info-block + .fill-in, .info-block + .info-block { margin-top: 24px; }
+.info-block ul { margin: 0; padding-left: 1.3em; }
+.info-block li { font-weight: 500; }
+.info-block li + li { margin-top: 14px; }
+.info-block li p { margin: 4px 0 0; font-weight: 400; color: var(--text-soft); line-height: 1.8; }
+
 /* ---------- 頁尾 ---------- */
 .site-footer {
   background: var(--bg-apricot);

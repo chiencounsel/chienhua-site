@@ -9,8 +9,7 @@
 
 | 檔案 | 內容 |
 |---|---|
-| `index.html` | 首頁 |
-| `about.html` | 關於心理師 |
+| `index.html` | 首頁（包含「關於心理師」介紹與專業訓練） |
 | `articles.html` | 心理文章列表（搜尋、分類、分頁） |
 | `articles/` | 10 篇文章，每篇一個檔案 |
 | `assets/css/style.css` | 顏色、字體、版面 |
@@ -31,7 +30,7 @@
 2. **照片**（已完成）：目前是 `assets/images/portrait.jpg`，若要換照片見下方「換照片」。
 3. **主視覺背景圖（選擇性）**：`assets/css/style.css` 最上方的 `--hero-photo`。
 4. **執業登記資訊**：每個 `.html` 檔頁尾的註解 `<!-- <p>執業登記：（請填寫）</p> -->`。
-5. **關於頁的「專業訓練」與「工作取向」**：`about.html` 裡兩個虛線框的區塊。
+5. **專業訓練**：在首頁 `index.html` 的「關於心理師」區塊下方。還沒填的「專業訓練」那一行目前藏在註解裡，填好後把註解符號拿掉。
 6. **文章全文**：`articles/` 裡每篇文章中「請在此貼上全文」的位置。
 7. **文章日期**：目前是假日期（2026 年 12 月 1 日起每週一篇）。
 8. **分享縮圖（og:image）**：每頁 `<head>` 裡被註解掉的 `og:image`。
@@ -78,7 +77,7 @@
 ### 個人照片
 1. 準備一張直式照片（照片會裁成 4:5 顯示，臉放在畫面中間附近比較好），寬度約 1000 像素、檔案大小 300KB 以內，檔名用英文，例如 `portrait-2.jpg`。
 2. 放進 `assets/images/` 資料夾。
-3. 打開 `index.html` 和 `about.html`，把 `assets/images/portrait.jpg` 改成新照片的檔名。
+3. 打開 `index.html`，把 `assets/images/portrait.jpg` 改成新照片的檔名。
 4. `alt="諮商心理師陳芊華的照片"` 是給看不到圖片的人（例如使用螢幕報讀的人）的文字描述，可以依照片內容調整。
 
 ### 首頁主視覺背景
@@ -94,7 +93,7 @@
 ## 六、如何發布到 GitHub Pages
 
 1. 到 [github.com](https://github.com) 登入，按右上角「+」→「New repository」，取一個英文名稱（例如 `counseling-site`），設為 Public，按「Create repository」。
-2. 在新的 repository 頁面按「uploading an existing file」，把這個資料夾裡**所有檔案和資料夾**（`index.html`、`about.html`、`articles.html`、`articles`、`assets`、`robots.txt`、`sitemap.xml`、`README.md`）拖進去，按「Commit changes」。
+2. 在新的 repository 頁面按「uploading an existing file」，把這個資料夾裡**所有檔案和資料夾**（`index.html`、`articles.html`、`articles`、`assets`、`robots.txt`、`sitemap.xml`、`README.md`）拖進去，按「Commit changes」。
    （如果你已經會用 git，也可以直接 `git push`。）
 3. 進入 repository 的「Settings」→ 左側「Pages」。
 4. 「Source」選「Deploy from a branch」，Branch 選 `main`、資料夾選 `/ (root)`，按「Save」。

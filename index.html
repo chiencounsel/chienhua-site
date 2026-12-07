@@ -28,7 +28,7 @@
       </button>
       <ul class="nav-menu" id="nav-menu">
         <li><a href="index.html" aria-current="page">首頁</a></li>
-        <li><a href="about.html">關於心理師</a></li>
+        <li><a href="index.html#about">關於心理師</a></li>
         <li><a href="articles.html">心理文章</a></li>
         <li><a href="#contact">聯絡</a></li>
       </ul>
@@ -44,14 +44,14 @@
           <p class="hero-lead">電影、戲劇與生活裡的每一段故事，都可能是我們理解情緒、關係與自己的入口。這裡是一個慢慢讀、慢慢想的地方。</p>
           <div class="btn-row">
             <a class="btn btn-primary" href="articles.html">閱讀心理文章</a>
-            <a class="btn btn-secondary" href="about.html">了解心理師</a>
+            <a class="btn btn-secondary" href="#about">了解心理師</a>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 2 心理師介紹 -->
-    <section class="section section-apricot" aria-labelledby="intro-title">
+    <!-- 2 心理師介紹（含專業訓練） -->
+    <section id="about" class="section section-apricot" aria-labelledby="intro-title">
       <div class="container">
         <div class="intro-grid">
           <figure class="photo-frame">
@@ -66,8 +66,29 @@
             <p>以前我以為，諮商就是給建議。現在我更相信，諮商是陪著一個人，慢慢看見自己的樣子。</p>
             <p>我喜歡用電影與戲劇當作入口，因為我們常常在別人的故事裡，認出自己的一小部分。在這個網站，我想用生活的語言，分享情緒理解、自我覺察與心理教育。</p>
             <div class="btn-row">
-              <a class="btn btn-secondary" href="about.html">了解更多</a>
+              <a class="btn btn-secondary" href="#training">查看學經歷</a>
             </div>
+          </div>
+        </div>
+
+        <div class="read-width training">
+          <!-- 專業訓練：每一類放在一個 <li>…</li> 裡；同一類有多行時，在 <p> 裡用 <br> 換行 -->
+          <div class="info-block fade-in">
+            <h2 id="training">專業訓練</h2>
+            <ul>
+              <li>學歷：
+                <p>實踐大學 家庭諮商與輔導研究所</p>
+              </li>
+              <li>經歷：晴風治療所合作心理師
+                <p>華人心理治療研究發展基金會 心理健康急救專員
+                <br>臺灣心理健康急救 關懷青少年課程 種子講師
+                <br>臺灣戲劇復原力協會 青少年戲劇治療團體帶領
+                <br>大專輔導中心 個別諮商輔導與團體帶領</p>
+              </li>
+              <!-- 【請自行填寫】專業訓練：填好後把這一行前後的註解符號拿掉，就會顯示在網站上
+              <li>專業訓練：請在這裡填寫</li>
+              -->
+            </ul>
           </div>
         </div>
       </div>

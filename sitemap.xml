@@ -2,7 +2,6 @@
 <!-- 【請自行填寫】把所有 https://YOUR-ACCOUNT.github.io/YOUR-REPO 換成你的網站網址 -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://YOUR-ACCOUNT.github.io/YOUR-REPO/</loc></url>
-  <url><loc>https://YOUR-ACCOUNT.github.io/YOUR-REPO/about.html</loc></url>
   <url><loc>https://YOUR-ACCOUNT.github.io/YOUR-REPO/articles.html</loc></url>
   <url><loc>https://YOUR-ACCOUNT.github.io/YOUR-REPO/articles/name-your-emotion.html</loc></url>
   <url><loc>https://YOUR-ACCOUNT.github.io/YOUR-REPO/articles/end-of-day-ritual.html</loc></url>

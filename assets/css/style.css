@@ -631,6 +631,10 @@ a:hover { color: var(--apricot-deep-hover); }
 .info-block li { font-weight: 500; }
 .info-block li + li { margin-top: 14px; }
 .info-block li p { margin: 4px 0 0; font-weight: 400; color: var(--text-soft); line-height: 1.8; }
+.training { margin-top: clamp(40px, 6vw, 64px); }
+
+/* 點導覽或按鈕跳到頁面內某處時，避免標題被上方固定的導覽列擋住 */
+[id] { scroll-margin-top: 88px; }
 
 /* ---------- 頁尾 ---------- */
 .site-footer {
